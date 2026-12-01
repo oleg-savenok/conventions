@@ -16,9 +16,9 @@ Add to the project's `AGENTS.md` (and a `CLAUDE.md` containing `@AGENTS.md`), li
 ```md
 ## Shared conventions
 Before writing code, fetch and follow these (always the latest version):
-- https://raw.githubusercontent.com/OWNER/vault/main/docs/general-conventions.md
-- https://raw.githubusercontent.com/OWNER/vault/main/docs/git.md
-- https://raw.githubusercontent.com/OWNER/vault/main/docs/js-conventions.md
-- https://raw.githubusercontent.com/OWNER/vault/main/docs/css-conventions.md
-- https://raw.githubusercontent.com/OWNER/vault/main/docs/nuxt.md
+- https://raw.githubusercontent.com/oleg-savenok/conventions/main/docs/general-conventions.md
+- https://raw.githubusercontent.com/oleg-savenok/conventions/main/docs/git.md
+- https://raw.githubusercontent.com/oleg-savenok/conventions/main/docs/js-conventions.md
+- https://raw.githubusercontent.com/oleg-savenok/conventions/main/docs/css-conventions.md
+- https://raw.githubusercontent.com/oleg-savenok/conventions/main/docs/nuxt.md
 ```
