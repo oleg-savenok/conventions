@@ -19,6 +19,10 @@ Nuxt + Vue, plain JavaScript. See also [[general-conventions]], [[js-conventions
 - CMS blocks live in `Payload/` and resolve from `blockType` via `PayloadComponent.vue` (`Payload/Sections/SectionTestimonials.vue` gets a `block` prop). Pairs with [[payload#Blocks]].
 - Keep components small: split a sub-part into its own component.
 
+## Sliders (Swiper)
+- Every horizontal slider is Swiper (`swiper/vue`), no custom scroll containers.
+- Always support side scroll (trackpad / Magic Mouse swipe, Shift + wheel): add the `Mousewheel` module with `:mousewheel="{ forceToAxis: true, releaseOnEdges: true, sensitivity: 1, thresholdDelta: 6 }"`. `forceToAxis` keeps vertical wheel scrolling the page, `releaseOnEdges` hands it back at the ends.
+
 ## Animation (GSAP)
 - From `useNuxtApp()`: `const { $gsap, $splitText, $scrollTrigger } = useNuxtApp()`.
 - Kill timelines and revert splits in `onBeforeUnmount`.
