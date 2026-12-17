@@ -17,7 +17,8 @@ Nuxt + Vue, plain JavaScript. See also [[general-conventions]], [[js-conventions
 - Template separators: `<!-- Slider -->`, `<!-- Navigation -->`.
 - Files PascalCase, prefixed with their folder: `Testimonials/TestimonialsItem.vue`.
 - CMS blocks live in `Payload/` and resolve from `blockType` via `PayloadComponent.vue` (`Payload/Sections/SectionTestimonials.vue` gets a `block` prop). Pairs with [[payload#Blocks]].
-- Keep components small: split a sub-part into its own component.
+- Keep components small: split a sub-part into its own component. ESLint warns at 200 lines and errors at 300.
+- A split-out component must be self-sufficient: it owns its markup, state, behaviour and styles. Split lists, grids, repeated items and parts with their own logic or interaction (a card, a slider, a flip panel). Don't split plain content: a title or a description is just text, so `SectionSomethingTitle` adds a file and a prop and nothing else.
 
 ## Sliders (Swiper)
 - Every horizontal slider is Swiper (`swiper/vue`), no custom scroll containers.
